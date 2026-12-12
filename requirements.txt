@@ -1,0 +1,42 @@
+# Backend
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+
+# Database
+sqlalchemy
+psycopg[binary]
+alembic
+pgvector
+
+# Data Engineering
+pandas
+numpy
+httpx
+
+# Generative AI
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+langgraph
+langsmith
+langgraph-checkpoint-postgres
+
+# RAG
+langchain-text-splitters
+langchain-postgres
+pypdf
+
+# Web Research
+langchain-tavily
+
+# Configuration
+python-dotenv
+
+# Testing and Code Quality
+pytest
+pytest-asyncio
+pytest-cov
+ruff
