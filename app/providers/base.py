@@ -1,12 +1,9 @@
 from abc import ABC, abstractmethod
+from collections.abc import Iterator
 
 
 class CricketDataProvider(ABC):
 
     @abstractmethod
-    async def get_player_profile(self, player_id):
-        pass
-
-    @abstractmethod
-    async def get_player_stats(self, player_id):
+    def get_matches(self) -> Iterator[dict]:
         pass
