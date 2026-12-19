@@ -10,7 +10,7 @@ class Settings(BaseSettings):
     anthropic_api_key: SecretStr
 
     llm_model: str
-    llm_temperature: float = 0.2
+    # llm_temperature: float = 0.2
     llm_max_tokens: int = 1024
     llm_timeout: int = 30
 

@@ -16,7 +16,7 @@ def get_llm() -> BaseChatModel:
         return ChatAnthropic(
             model=settings.llm_model,
             api_key=settings.anthropic_api_key.get_secret_value(),
-            temperature=settings.llm_temperature,
+            # temperature=settings.llm_temperature,
             max_tokens=settings.llm_max_tokens,
             timeout=settings.llm_timeout,
             max_retries=2
